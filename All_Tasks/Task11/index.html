@@ -3,24 +3,543 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thala 7 - Sneaker Store</title>
+    <title>Thala Sneaker Store</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main class="Landing-Page">
-        <header>
-            <nav class="navbar">
+        <header class ="header">
                 <div class="logo">
-                    <img src="images/logo.png" alt="Thala 7 Logo">
-                </div>
+                    Thala SE<strong>7</strong>EN<sup>®</sup>
+                </div>            
+                <nav class="navbar">
                 <ul class="nav-links">
                     <li><a href="#">Home</a></li>
-                    <li><a href="#">Shop</a></li>
+                    <li><a href="#product-display">Shop</a></li>
                     <li><a href="#">About</a></li>
                     <li><a href="#">Contact</a></li>
                 </ul>
-            </nav>
+                </nav>
+                <div class="nav-actions">
+                <div class="search-box">
+                        <input type="text" placeholder="Search your product">
+                        <button type="submit">🔍</button>
+                </div>
+                    <div class="cart-image">
+                        <img src="./assets/icons/cart.svg" alt="cart-icon-image" title="Your Cart">
+                    </div>
+                    <img src="./assets/images/profile.png" alt="profile-image"class="profile-image" title="Profile">
+                </div>
         </header>
+        <section class="hero-section">
+            <div class="left-div">
+                <div class="title-heading">
+                    <h1>Welcome to Thala Sneaker Store</h1>
+                </div>
+                <div class="tagline">Discover the latest trends in sneakers and streetwear.
+                </div>
+                <div class="discription">
+                    Athletic & Running Shoes: Built for physical activities, featuring lightweight mesh uppers,
+                    <br> shock-absorbing midsoles, and rubber traction outsoles. The Premium color combination of the shoe
+                    <br>give you a unique confidance factor.
+                </div>
+                <a href="#product-display">
+                <button class="shop-btn">
+                    Shop Now
+                </button>
+                </a>
+            </div>
+            <div class="right-div">
+                <div class="hero-image">
+                    <img src="./assets/images/sneaker.png" alt="sneaker-image">
+                </div>
+            </div>
+        </section>
     </main>
+    <section class="services">
+        <div class="service-item">
+            <img src="./assets/icons/customers.svg" alt="customer">
+            <div>
+                <h2>50k+</h2>
+                <p>Trusted Order</p>
+            </div>
+        </div>
+        <div class="service-item">
+            <img src="./assets/icons/quality.svg" alt="quality">
+            <div><h2>High Quality</h2></div>
+        </div>
+        <div class="service-item">
+            <img src="./assets/icons/rating.svg" alt="rating">
+            <div>
+                <h2>4.8/5</h2>
+                <p>Ratings</p>
+            </div>
+        </div>
+        <div class="service-item">
+            <img src="./assets/icons/cash-on-delivery.svg" alt="cash-on-delivery" class="cash-icon">
+            <div>
+                <h2>Cash on Delivery Aailable</h2>
+                <p>Delier all over India</p>
+            </div>
+        </div>
+    </section>
+<section id="product-display">
+    <div class="breadcrumb">
+        <a href="#">Home</a>
+        <span> &gt; </span>
+        <a href="#">Thala For A Reason</a>
+    </div>
+    <div class="product-main">
+        <div class="product-image">
+            <img src="./assets/images/sneaker.png"
+                 alt="Seven By M.S. Dhoni Running Shoes">
+        </div>
+        <div class="product-info">
+            <h1>Seven By M.S. Dhoni Mens's Hogun Multi-Color Running Shoes</h1>
+            <p class="product-description">
+                Discover exceptional comfort and performance with these
+                lightweight running shoes. Designed with breathable mesh,
+                shock-absorbing midsoles and durable rubber outsoles.
+            </p>
+            <div class="price-section">
+                <h2 class="product-price">₹1,599</h2>
+                <div class="sale-details">
+                    <h3>Save 52%</h3>
+                    <p>Inclusive of all Taxes</p>
+                </div>
+            </div>
+            <div class="quality-section">
+                <div class="quality-item">
+                    <span>✓</span>
+                    <p>Premium Quality</p>
+                </div>
+                <div class="quality-item">
+                    <span>✓</span>
+                    <p>Comfortable Fit</p>
+                </div>
+                <div class="quality-item">
+                    <span>✓</span>
+                    <p>Durable Outsole</p>
+                </div>
+            </div>
+            <div class="product-actions">
+                <select aria-label="Order Quantity">
+                    <option value="1">Qty 01</option>
+                    <option value="2">Qty 02</option>
+                    <option value="3">Qty 03</option>
+                    <option value="4">Qty 04</option>
+                </select>
+                <a href="#shopping-cart">
+                <button class="add-cart-btn">
+                    🛒 ADD TO CART
+                </button>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-gallery">
+        <h2>Product Images</h2>
+        <div class="gallery-container">
+            <div class="gallery-image">
+                <img src="./assets/images/SneakerAngleCollage.png" alt="Shoe front view">
+            </div>
+            <div class="gallery-image">
+                <img src="./assets/images/back-angle.png" alt="Shoe side view">
+            </div>
+            <div class="gallery-image">
+                <img src="./assets/images/front-angle.png" alt="Shoe back view">
+            </div>
+
+            <div class="gallery-image">
+                <img src="./assets/images/side-angle.png" alt="Shoe sole view">
+            </div>
+            <div class="gallery-image">
+                <img src="./assets/images/bottom-angle.png" alt="Shoe detail view">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="shopping-cart">
+    <div class="cart-layout">
+        <div class="cart-left-container">
+            <h1 class="cart-heading">Shopping Cart</h1>
+            <div class="cart-table-container">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                            <th>Remove</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="cart-product">
+                                    <div class="cart-product-info">
+                                        <h3>Seven Running Shoes</h3>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <select class="cart-quantity"
+                                        aria-label="Product quantity">
+                                    <option value="1">01</option>
+                                    <option value="2">02</option>
+                                    <option value="3">03</option>
+                                    <option value="4">04</option>
+                                </select>
+                            </td>
+                            <td class="cart-price">₹1,599</td>
+                            <td>
+                                <button class="remove-btn"
+                                        aria-label="Remove product"
+                                        title="Remove product">
+                                    ❌
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="cart-product">
+                                    <div class="cart-product-info">
+                                        <h3>Seven Running Shoes</h3>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <select class="cart-quantity"
+                                        aria-label="Product quantity">
+                                    <option value="1">01</option>
+                                    <option value="2">02</option>
+                                    <option value="3">03</option>
+                                    <option value="4">04</option>
+                                </select>
+                            </td>
+                            <td class="cart-price">₹1,599</td>
+                            <td>
+                                <button class="remove-btn"
+                                        aria-label="Remove product"
+                                        title="Remove product">
+                                    ❌
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="cart-product">
+                                    <div class="cart-product-info">
+                                        <h3>Seven Running Shoes</h3>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <select class="cart-quantity"
+                                        aria-label="Product quantity">
+                                    <option value="1">01</option>
+                                    <option value="2">02</option>
+                                    <option value="3">03</option>
+                                    <option value="4">04</option>
+                                </select>
+                            </td>
+                            <td class="cart-price">₹1,599</td>
+                            <td>
+                                <button class="remove-btn"
+                                        aria-label="Remove product"
+                                        title="Remove product">
+                                    ❌
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="cart-product">
+                                    <div class="cart-product-info">
+                                        <h3>Seven Running Shoes</h3>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <select class="cart-quantity"
+                                        aria-label="Product quantity">
+                                    <option value="1">01</option>
+                                    <option value="2">02</option>
+                                    <option value="3">03</option>
+                                    <option value="4">04</option>
+                                </select>
+                            </td>
+                            <td class="cart-price">₹1,599</td>
+                            <td>
+                                <button class="remove-btn"
+                                        aria-label="Remove product"
+                                        title="Remove product">
+                                    ❌
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="cart-product">
+                                    <div class="cart-product-info">
+                                        <h3>Seven Running Shoes</h3>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <select class="cart-quantity"
+                                        aria-label="Product quantity">
+                                    <option value="1">01</option>
+                                    <option value="2">02</option>
+                                    <option value="3">03</option>
+                                    <option value="4">04</option>
+                                </select>
+                            </td>
+                            <td class="cart-price">₹1,599</td>
+                            <td>
+                                <button class="remove-btn"
+                                        aria-label="Remove product"
+                                        title="Remove product">
+                                    ❌
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="cart-right-container">
+            <div class="order-summary">
+                <div class="coupon-section">
+                    <label for="coupon-code">Enter Coupon Code?</label>
+                    <div class="coupon-input">
+                        <input
+                            type="text"
+                            id="coupon-code"
+                            placeholder="Enter coupon code">
+                        <button type="button" class="apply-coupon">
+                            Apply
+                        </button>
+                    </div>
+                </div>
+                <div class="price-details">
+                    <div class="price-row">
+                        <span>Sub Total</span>
+                        <span>₹7,995</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Taxes</span>
+                        <span>Included</span>
+                    </div>
+
+                    <div class="price-row discount-row">
+                        <span>Discount</span>
+                        <span>₹996</span>
+                    </div>
+                    <div class="price-divider"></div>
+                    <div class="price-row total-row">
+                        <h3>Total</h3>
+                        <h3>₹6,999</h3>
+                    </div>
+                </div>
+                <a href="#payment-section">
+                <button class="pay-now-btn" type="button">
+                    PAY NOW
+                </button></a>
+                <div class="payment-security">
+                    <p>Secure payments powered by</p>
+                    <div class="razorpay-logo">
+                        <img src="./assets/icons/Razorpay_logo.svg" alt="razorpay">
+                    </div>
+                    <div class="payment-methods">
+                        <span>UPI</span>
+                        <span>VISA</span>
+                        <span>Mastercard</span>
+                        <span>Net Banking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="cart-bottom-container">
+         <div class="continue-shopping">
+                <a href="#product-display">< Continue Shopping</a>
+        </div>
+    </div>
+</section>
+
+<section id="payment-section">
+        <div class="checkout-left-container">
+        <div class="checkout-layout">
+            <h2 class="checkout-heading-2">Checkout</h2><br>
+            <h1 class="checkout-heading">Contact Details</h1>
+            <div class="customer-email">
+                <label for="customer-email">Email ID</label>
+                <input
+                    type="email"
+                    id="customer-email"
+                    placeholder="Enter your email address">
+            </div>
+            <div class="payment-method-section">
+                <h2>Payment</h2>
+                <div class="payment-method-options">
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="payment-method"
+                            checked
+                        >
+                        <span>💳 Cards</span>
+                    </label>
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="payment-method"
+                        >
+                        <span>📱 UPI</span>
+                    </label>
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="payment-method"
+                        >
+                        <span>🏦 Bank</span>
+                    </label>
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="payment-method"
+                        >
+                        <span>🎁 Amazon Gift Card</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="payment-method"
+                        >
+                        <span>₿ Crypto</span>
+                    </label>
+                </div>
+            </div>
+            <div class="card-details-section">
+                <div class="card-section-heading">
+                </div>
+                <div class="form-group">
+                    <label for="card-number">Card Number</label>
+                    <input
+                        type="number"
+                        id="card-number"
+                        name="card-number"
+                        placeholder="12345">
+                </div>
+                <div class="card-row">
+                    <div class="form-group">
+                        <label for="expiry-date">Expiry Date</label>
+                        <input
+                            type="text"
+                            id="expiry-date"
+                            placeholder="MM/YY"
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input
+                            type="password"
+                            id="cvv"
+                            placeholder="•••"
+                        >
+                    </div>
+                </div>
+                <div class="card-row">
+                    <div class="form-group">
+                        <label for="country">Country</label>
+                        <input
+                            type="text"
+                            id="country"
+                            placeholder="India"
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="zip-code">ZIP </label>
+                        <input
+                            type="text"
+                            id="zip-code"
+                            name="zip-code"
+                            placeholder="XXXX"
+                        >
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <div class="checkout-right-container">
+            <h2>Order Summary</h2>
+            <div class="checkout-summary-right">
+                <div class="checkout-coupon">
+                    <label for="checkout-coupon">
+                        Enter Coupon Code
+                    </label>
+                    <div class="checkout-coupon-input">
+                        <input
+                            type="text"
+                            id="checkout-coupon"
+                            placeholder="COUPONcode"
+                        >
+                        <button type="button">
+                            Apply Coupon
+                        </button>
+                    </div>
+                </div>
+                <div class="checkout-price-details">
+                    <div class="checkout-price-row">
+                        <span>Sub Total</span>
+                        <span>₹7,995</span>
+                    </div>
+                    <div class="checkout-price-row">
+                        <span>Taxes</span>
+                        <span>Included</span>
+                    </div>
+                    <div class="checkout-price-row checkout-discount">
+                        <span>Discount</span>
+                        <span>₹996</span>
+                    </div>
+                    <div class="checkout-divider"></div>
+                    <div class="checkout-total">
+                        <h3>Total</h3>
+                        <h3>₹6,999</h3>
+                    </div>
+                </div>
+            </div>
+                <div class="checkout-security">
+                <button class="checkout-pay-btn" type="button">
+                    PAY NOW →
+                </button>
+                    <p>Secure payments powered by</p>
+                    <img
+                        src="./assets/icons/Razorpay_logo.svg"
+                        alt="Razorpay"
+                        class="checkout-razorpay"
+                    >
+                    <div class="checkout-payment-methods">
+                        <span>UPI</span>
+                        <span>VISA</span>
+                        <span>Mastercard</span>
+                        <span>Net Banking</span>
+                    </div>
+                </div>
+        </div>
+    </div>
+</section>
 </body>
 </html>
