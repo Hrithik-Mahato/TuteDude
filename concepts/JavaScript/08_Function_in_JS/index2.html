@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Operations | JavaScript</title>
+</head>
+
+<body style="margin:0; background:#f4f5fa; color:#191c32; font-family:Arial, sans-serif;">
+    <main style="max-width:760px; margin:auto; padding:clamp(24px,7vh,76px) 16px;">
+
+        <header style="display:flex; align-items:center; gap:16px; margin-bottom:24px;">
+            <span aria-hidden="true" style="background:#ffdf44; border-radius:10px; padding:17px 6px 4px 14px; font:bold 27px Arial; letter-spacing:-1px;">JS</span>
+            <div>
+                <p style="margin:0 0 4px; color:#62667e; font-size:11px; letter-spacing:1.8px; font-weight:bold;">JAVASCRIPT FUNCTIONS</p>
+                <h1 style="font-size:clamp(26px,5vw,37px); letter-spacing:-1px; margin:0;">Array operations</h1>
+            </div>
+        </header>
+
+        <section style="background:white; padding:clamp(16px,4vw,30px); border:1px solid #e0e3ef; border-radius:20px; box-shadow:0 8px 28px #22234c0a;">
+            <!-- Form submit karne par JavaScript chalegi. -->
+            <form id="arrayForm">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+                    <label for="numbers" style="font-size:16px; font-weight:bold;">Input array</label>
+                    <button type="button" id="reset" style="background:none; border:0; color:#5144c2; font-size:14px; padding:6px 0 6px 6px; cursor:pointer;">↺ Reset sample</button>
+                </div>
+                <p id="hint" style="font-size:14px; color:#60667d; margin:4px 0 14px;">Enter integers separated by commas.</p>
+                <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                    <input id="numbers" type="text" value="4, 8, 2, 11, 6, 7, 10" aria-describedby="hint error"
+                        style="min-width:0; flex:5 1 240px; padding:14px; font:16px Consolas, monospace; border:1px solid #bec3d9; border-radius:10px; color:#242644; outline-color:#5848d4;">
+                    <button type="submit" style="flex:1 0 130px; border:none; border-radius:10px; background:#5744cb; padding:15px 12px; font-size:15px; font-weight:bold; color:white; cursor:pointer;">▶ &nbsp;Run code</button>
+                </div>
+                <p id="error" role="alert" style="color:#ae243b; margin:12px 0 0; font-size:14px;" hidden></p>
+            </form>
+
+            <div id="results" aria-live="polite">
+                <!-- Array ke har number ke neeche uska index dikhega. -->
+                <div style="background:#1b1d33; color:white; padding:20px; border-radius:14px; margin:24px 0 16px;">
+                    <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+                        <code id="length" style="color:#e3e2f8; font-size:14px;"></code>
+                        <span style="color:#ffda79; font-size:13px;">● &nbsp;Odd numbers</span>
+                    </div>
+                    <div style="display:flex; gap:12px; margin-top:20px;">
+                        <div style="font:13px monospace; color:#c0c3db;">
+                            <div style="line-height:44px;">Value</div>
+                            <div style="margin-top:9px;">Index</div>
+                        </div>
+                        <div id="arrayView" style="display:flex; flex:1; min-width:0; gap:8px; overflow-x:auto; padding-bottom:4px;"></div>
+                    </div>
+                </div>
+
+                <div style="display:flex; flex-wrap:wrap; gap:12px;">
+                    <div style="flex:1 1 154px; background:#eeebff; color:#4534ae; padding:18px; border-radius:14px;">
+                        <strong style="font-size:15px;">Maximum</strong>
+                        <div id="maximum" style="font-size:36px; font-weight:bold; margin:8px 0; overflow-wrap:anywhere;"></div>
+                        <code>findMaximum()</code>
+                    </div>
+                    <div style="flex:1 1 154px; background:#def6ee; color:#10634f; padding:18px; border-radius:14px;">
+                        <strong style="font-size:15px;">Sum</strong>
+                        <div id="sum" style="font-size:36px; font-weight:bold; margin:8px 0; overflow-wrap:anywhere;"></div>
+                        <code>calculateSum()</code>
+                    </div>
+                    <div style="flex:1 1 154px; background:#fff1cf; color:#874a07; padding:18px; border-radius:14px;">
+                        <strong style="font-size:15px;">Odd count</strong>
+                        <div id="oddCount" style="font-size:36px; font-weight:bold; margin:8px 0; overflow-wrap:anywhere;"></div>
+                        <code>countOdd()</code>
+                    </div>
+                </div>
+            </div>
+
+            <details style="margin-top:22px; padding-top:18px; border-top:1px solid #e2e4ef;">
+                <summary style="cursor:pointer; font-size:15px; font-weight:bold; color:#494178;">View JavaScript functions</summary>
+                <pre id="source" style="background:#f4f5fa; padding:16px; border-radius:10px; overflow:auto; line-height:1.6; margin-bottom:0;"></pre>
+            </details>
+        </section>
+        <p style="text-align:center; font-size:14px; color:#60667d; line-height:1.6;">Press <b>Ctrl + Shift + J</b> in Chrome to see the console output.</p>
+    </main>
+
+    <script>
+        // 1. Normal function: ab tak ka sabse bada number yaad rakho.
+        function findMaximum(arr) {
+            let max = arr[0];
+
+            for (let i = 1; i < arr.length; i++) {
+                if (arr[i] > max) {
+                    max = arr[i];
+                }
+            }
+            return max;
+        }
+
+        // 2. Anonymous function: har number ko total mein add karo.
+        const calculateSum = function (arr) {
+            let sum = 0;
+
+            for (let i = 0; i < arr.length; i++) {
+                sum += arr[i];
+                // Bahut bade sum par galat result dikhane se bacho.
+                if (!Number.isSafeInteger(sum)) {
+                    return undefined;
+                }
+            }
+            return sum;
+        };
+
+        // 3. Arrow function: sirf odd number milne par count badhao.
+        const countOdd = (arr) => {
+            let count = 0;
+
+            for (let i = 0; i < arr.length; i++) {
+                if (arr[i] % 2 !== 0) {
+                    count++;
+                }
+            }
+            return count;
+        };
+
+        // Neeche ka code HTML ko upar wale teen functions se connect karta hai.
+        const input = document.getElementById("numbers");
+        const error = document.getElementById("error");
+        const results = document.getElementById("results");
+
+        function showError(message) {
+            error.textContent = message;
+            error.hidden = false;
+            results.hidden = true;
+            input.setAttribute("aria-invalid", "true");
+        }
+
+        function runCode() {
+            // split(",") text ko alag karta hai. Number() text ko number banata hai.
+            const parts = input.value.split(",");
+            const numbers = [];
+
+            for (let part of parts) {
+                const text = part.trim();
+                const number = Number(text);
+
+                if (!/^[+-]?[0-9]+$/.test(text) || !Number.isSafeInteger(number)) {
+                    showError("Enter whole numbers like 4, -3, 0, 7. Check for missing or very large values.");
+                    return;
+                }
+                numbers.push(number);
+            }
+
+            const maximum = findMaximum(numbers);
+            const total = calculateSum(numbers);
+            const oddCount = countOdd(numbers);
+
+            if (total === undefined) {
+                showError("The sum is too large to display accurately. Try smaller numbers.");
+                return;
+            }
+
+            // Assignment ka console output.
+            console.log("Original Array:", numbers);
+            console.log("Maximum Number:", maximum);
+            console.log("Sum of Elements:", total);
+            console.log("Count of Odd Numbers:", oddCount);
+
+            // Wahi answers ab HTML page par dikhao.
+            error.hidden = true;
+            results.hidden = false;
+            input.removeAttribute("aria-invalid");
+            document.getElementById("maximum").textContent = maximum;
+            document.getElementById("sum").textContent = total;
+            document.getElementById("oddCount").textContent = oddCount;
+            document.getElementById("length").textContent = "arr.length = " + numbers.length;
+            drawArray(numbers);
+        }
+
+        // Har element ko uske index ke saath dikhao. Odd numbers ko yellow rakho.
+        function drawArray(arr) {
+            const view = document.getElementById("arrayView");
+            view.replaceChildren();
+
+            for (let i = 0; i < arr.length; i++) {
+                const cell = document.createElement("div");
+                cell.style.cssText = "flex:1; min-width:max-content; text-align:center; font:13px monospace; color:#c0c3db;";
+
+                const value = document.createElement("div");
+                value.style.cssText = "padding:0 12px; margin-bottom:9px; border-radius:8px; font:bold 19px/44px monospace; background:#343751; color:white;";
+                value.textContent = arr[i];
+
+                if (arr[i] % 2 !== 0) {
+                    value.style.background = "#ffda79";
+                    value.style.color = "#432b00";
+                }
+
+                cell.append(value, String(i));
+                view.append(cell);
+            }
+            view.scrollLeft = 0;
+        }
+
+        // Button click ya Enter press karne par page reload hone se roko.
+        document.getElementById("arrayForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            runCode();
+        });
+
+        document.getElementById("reset").addEventListener("click", function () {
+            input.value = input.defaultValue;
+            runCode();
+        });
+
+        // Wahi teen functions page par bhi padh sakte ho.
+        document.getElementById("source").textContent = [
+            "// Normal function\n" + findMaximum,
+            "// Anonymous function\nconst calculateSum = " + calculateSum + ";",
+            "// Arrow function\nconst countOdd = " + countOdd + ";"
+        ].join("\n\n").replace(/^ {8}/gm, "");
+
+        // Page khulte hi sample array par functions chalao.
+        runCode();
+    </script>
+</body>
+</html>
