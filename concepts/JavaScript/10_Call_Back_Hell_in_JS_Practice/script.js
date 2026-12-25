@@ -19,3 +19,10 @@ const the_divide=(a,b)=>{
     return a/b;
 }
 console.log("This is from the divide "+the_divide(9,3));
+
+const myPromise=new Promise(
+    (resolve,reject)=>{
+        resolve("Food delivered successfully!");
+    });
+myPromise.then((message)=>{console.log(message);
+})

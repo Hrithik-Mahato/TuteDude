@@ -17,3 +17,11 @@ function divide(a,b){
     return a/b;
 }
 console.log(divide(10,2));
+
+const myPromise = new Promise((resolve, reject) => {
+    resolve("Food delivered successfully!");
+});
+
+myPromise.then((message) => {
+    console.log(message);
+});
