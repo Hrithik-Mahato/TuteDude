@@ -3,30 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Task17:Promise based Division Function JavaScript</title>
-    <style>
-        body {
-            font-family:Verdana, Geneva, Tahoma, sans-serif;
-            margin: 0;
-            padding: 30px;
-            min-height: 100vh;
-            box-sizing: border-box;
-            background-image: linear-gradient(
-                rgba(0, 0, 0, 0.75),
-                rgba(0, 0, 0, 0.75)
-            ), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaNZvwpaZJfiTPkj_cnSgXYjUHQspeCKTpIo-wov-_CQ&s=10");
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            background-color: #222;
-            color: white;
-        }
-    </style>
+    <title>Task 18: JS DOM and Event Handling</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1 style="text-align: center;">Promise based Division Function JavaScript</h1>
-    <h2 style="text-align: center;">Open the console to see the output</h2>
+    <main>
+        <header>
+        <h2 style="text-align: center;">Task 18: JavaScript DOM and </h2>
+        <h1 id="greeting" >Hello</h1>
+        <p>Click a box to fill it with color.</p>
+        </header>
+
+        <div class="boxes">
+            <button class="box" data-color="red">Red</button>
+            <button class="box" data-color="blue">Blue</button>
+            <button class="box" data-color="green">Green</button>
+            <button class="box" data-color="yellow">Yellow</button>
+        </div>
+        <form id="greeting-form">
+            <input id="name" type="text" placeholder="Enter your name then press Greetme Button">
+            <button class=submit-button type="submit">Greet Me</button>
+        </form>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,98 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(#dedbd1 1px, transparent 1px) 0 0 / 20px 20px #fffaf0;
+    color: #202038;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    width: min(90%, 800px);
+    padding: 40px 0;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(3rem, 9vw, 5.5rem);
+    letter-spacing: -0.05em;
+    overflow-wrap: anywhere;
+}
+
+p { margin: 10px 0 36px; font-size: 18px; }
+
+.boxes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+button, input {
+    border: 2px solid #202038;
+    border-radius: 14px;
+    padding: 15px 20px;
+    font: inherit;
+}
+
+button {
+    background: #202038;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 150ms;
+}
+
+button:hover { transform: translateY(-3px); }
+button:active { transform: translateY(2px); }
+
+.box {
+    aspect-ratio: 1;
+    background: white;
+    color: #202038;
+    font-size: 22px;
+    box-shadow: 4px 5px #202038;
+}
+
+/* Each shape gives a hint about the colour inside the box. */
+.box::before {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 20px;
+    background: #ff5454;
+    border-radius: 50%;
+}
+
+[data-color="blue"]::before { background: #477bff; border-radius: 6px; }
+[data-color="green"]::before {
+    background: #18b76d;
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    border-radius: 0;
+}
+[data-color="yellow"]::before {
+    background: #ffcf16;
+    border-radius: 5px;
+    transform: rotate(45deg) scale(0.8);
+}
+.box.filled::before { background: currentColor; }
+
+form {
+    margin: 42px auto 0;
+    display: flex;
+    max-width: 440px;
+    gap: 10px;
+}
+
+input { min-width: 0; flex: 1; }
+
+@media (max-width: 640px) {
+    .boxes { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .box { padding: 8px; }
+    form { margin-top: 30px; }
+    form button, input { padding: 14px 12px; }
+}

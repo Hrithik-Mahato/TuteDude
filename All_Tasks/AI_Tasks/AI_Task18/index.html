@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hello Colours</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <header>
+            <h1 id="greeting" aria-live="polite">Hello</h1>
+            <p>Click a box to fill it with colour.</p>
+        </header>
+
+        <div class="boxes">
+            <button class="box" data-color="red">red</button>
+            <button class="box" data-color="blue">blue</button>
+            <button class="box" data-color="green">green</button>
+            <button class="box" data-color="yellow">yellow</button>
+        </div>
+
+        <form id="greet-form">
+            <input id="name" type="text" placeholder="Enter your name" aria-label="Your name" autocomplete="name">
+            <button type="submit">Greet Me</button>
+        </form>
+    </main>
+</body>
+</html>

@@ -1,27 +1,30 @@
-const divide=(a,b)=>{
-    return new Promise((resolve,reject)=>{
-        if(b===0){
-            reject(new Error("Division by zero is not allowed."));
-            return;
+const boxes=document.querySelectorAll(".box");
+
+boxes.forEach(function (box){
+    box.addEventListener("click", function(){
+        const color=box.dataset.color;
+        box.style.backgroundColor=color;
+        box.classList.add("filled");
+
+        if(color==="blue" || color==="green"){
+            box.style.color="white";
+        }else{
+            box.style.color="black";
         }
-        resolve(a/b);
     });
-};
+});
 
-const runTestsCases = async()=>{
-    const cases=[
-        [40,2],[50,5],[4,0],[4,4],[1,0],[0,6]
-    ];
-    for (const [a,b] of cases){
-        console.log(`Dividing ${a} by ${b} is..`);
-        try{
-            const result=await divide(a,b);
-            console.log("Result:",result);
-            
-        }catch(error){
-            console.log("Error:", error.message);
-        }
-    };
-};
+const form=document.getElementById("greeting-form");
+const nameInput=document.getElementById("name");
+const greeting=document.getElementById("greeting");
 
-runTestsCases();
+form.addEventListener("submit", function(event){
+    event.preventDefault();
+    const name=nameInput.value.trim();
+
+    if(name===""){
+        greeting.textContent="Hello";
+    }else{
+        greeting.textContent="Hello, "+name;
+    }
+});
