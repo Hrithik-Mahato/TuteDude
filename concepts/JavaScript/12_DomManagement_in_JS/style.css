@@ -1,0 +1,21 @@
+.container{
+    background-color: aqua;
+    border-color: red;
+    border-width: 1px;
+    border-style: solid;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 500px;
+    padding:12px;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: coral;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

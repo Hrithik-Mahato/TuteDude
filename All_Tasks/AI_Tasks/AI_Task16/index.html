@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Records</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Student Records</h1>
+      <label>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/>
+        </svg>
+        <input type="search" id="search" aria-label="Search by name" placeholder="Search by name">
+      </label>
+    </header>
+    <p id="count" role="status"></p>
+    <section id="cards" aria-label="Student cards"></section>
+  </main>
+
+  <template id="student-template">
+    <article>
+      <div class="profile">
+        <span class="avatar" aria-hidden="true"></span>
+        <h2 class="name"></h2>
+      </div>
+      <dl>
+        <dt>Marks</dt><dd><strong class="marks"></strong> / 100</dd>
+        <dt>Class</dt><dd class="student-class"></dd>
+        <dt>Address</dt><dd class="address"></dd>
+      </dl>
+    </article>
+  </template>
+</body>
+</html>

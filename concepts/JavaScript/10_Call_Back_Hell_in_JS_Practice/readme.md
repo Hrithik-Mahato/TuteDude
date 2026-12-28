@@ -11,3 +11,4 @@ Ab teen possibilities hain.
 | Food prepare ho raha hai | `pending` | Result abhi nahi mila |
 | Food deliver ho gaya | `fulfilled` | Operation successful |
 | Order cancel ho gaya | `rejected` | Operation unsuccessful |
+ 

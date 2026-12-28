@@ -18,10 +18,24 @@ function divide(a,b){
 }
 console.log(divide(10,2));
 
-const myPromise = new Promise((resolve, reject) => {
+const myPromised = new Promise((resolve, reject) => {
     resolve("Food delivered successfully!");
 });
 
-myPromise.then((message) => {
+myPromised.then((message) => {
     console.log(message);
 });
+
+
+const food_available=false;
+
+const myPromise=new Promise((sucess, reject)=>{
+    if (foodAvailable){
+        sucess("Food deliver ho gaya");
+    } else {
+        reject(new Error("Food unavailable!"));
+    }
+});
+
+myPromise.then((message)=>{console.log(message);}).catch((error)=>{console.log(error.message);
+})
