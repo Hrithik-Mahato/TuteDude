@@ -13,9 +13,8 @@ const serviceName = document.getElementById("serviceName");
 const price = document.getElementById("price");
 const position = document.getElementById("position");
 const items = document.getElementById("items");
-const empty = document.getElementById("empty");
 const total= document.getElementById("total");
-const hint = document.getElementById("hint");
+
 const form=document.getElementById("bookingForm");
 const fullName = document.getElementById("fullName");
 
@@ -37,17 +36,9 @@ function nextService() {
 function showCart() {
     items.textContent = "";
     let amount = 0;
-    if (cart.length === 0) {
-        empty.style.display = "block";
-        hint.textContent = "Add to Cart keeps this service on screen.";
-    } else {
-        empty.style.display = "none";
-        hint.textContent = "Items in cart: " + cart.length + ". Book Now opens the form.";
-    }
     for (let i = 0; i < cart.length; i++) {
         const item = cart[i];
         amount = amount + item.price;
-
         const line = document.createElement("li");
         line.textContent = item.name + " — ₹" + item.price;
 
@@ -67,9 +58,7 @@ function addToCart() {
     showCart();
 }
 document.getElementById("skip").onclick = nextService;
-document.getElementById("addToCart").onclick = addToCart;
-
-document.getElementById("add").onclick = function () {
+document.getElementById("addToCart").onclick = function () {
     addToCart();
     nextService();
 };

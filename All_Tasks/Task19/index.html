@@ -25,7 +25,6 @@
         <div class="left-section">
             <section class="add-item">
                 <h2>Added Items</h2>
-                <p id="empty">No items added yet</p>
                 <ul id="items"></ul>
                 <div class="row total">
                     Total Amount
@@ -41,7 +40,7 @@
                     <input id="email" type="email" placeholder="use a mail" >
                     <label for="password">Password</label>
                     <input id="password" type="password" placeholder="use a strong password" >
-                    <button type="submit">Book Now</button>
+                    <button type="submit" id="book">Book Now</button>
                     <p id="success"></p>
                 </form>
                 <p id="warning"></p>
@@ -59,16 +58,8 @@
     <p id="position"></p>
     <div class="buttons">
         <button id="skip" class="light">Skip Item</button>
-        <button id="add">Add Item</button>
-    </div>
-    <div class="checkout">
-        <p id="hint">Add to Cart keeps this service on screen.</p>
-        <div class="buttons">
-            <button id="addToCart" class="light">Add to Cart</button>
-            <button id="book">Book Now</button>
-            <p id="warning"></p>
-            
-        </div>
+        <button id="addToCart">Add Item</button>
+        <p id="warning"></p>
     </div>
 </section>
     </main>
