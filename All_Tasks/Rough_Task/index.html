@@ -3,28 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Task 18: JS DOM and Event Handling</title>
+    <title>Task19:JS DOM Project</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <main>
-        <header>
-        <h2 style="text-align: center;">Task 18: JavaScript DOM and </h2>
-        <h1 id="greeting" >Hello</h1>
-        <p>Click a box to fill it with color.</p>
-        </header>
-
-        <div class="boxes">
-            <button class="box" data-color="red">Red</button>
-            <button class="box" data-color="blue">Blue</button>
-            <button class="box" data-color="green">Green</button>
-            <button class="box" data-color="yellow">Yellow</button>
+<body id="home">
+    <header>
+        <div class="logo">Bro<span>Wash</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+        <div class="user">
+            User01
+            <button id="logout">Logoout</button>
         </div>
-        <form id="greeting-form">
-            <input id="name" type="text" placeholder="Enter your name then press Greetme Button">
-            <button class=submit-button type="submit">Greet Me</button>
-        </form>
+    </header>
+
+    <main>
+        <div class="left-section">
+            <section class="add-item">
+                <h2>Added Items</h2>
+                <p id="empty">No items added yet</p>
+                <ul id="items"></ul>
+                <div class="row total">
+                    Total Amount
+                    <strong id="total">₹0</strong>
+                </div>
+            </section>
+            <section class="user-details">
+                <h2>Book Now</h2>
+                <form id="bookingForm">
+                    <label for="fullName">Full Name</label>
+                    <input id="fullName" type="text" placeholder="Enter your name" >
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="you@example.com" >
+                    <label for="password">Password</label>
+                    <input id="password" type="password" placeholder="Use a demo password" >
+                    <button type="submit">Book Now</button>
+                    <p id="success"></p>
+                </form>
+                <p id="warning"></p>
+            </section>
+        </div>
+
+<section class="Right-section" id="services">
+    <h1>Browse Our Services</h1>
+    <p>Choose a laundry service and add it to your cart.</p>
+    <img id="photo" src="images/0.jpg" alt="Wash and Fold">
+    <div class="row">
+        <h2 id="serviceName"></h2>
+        <strong id="price"></strong>
+    </div>
+    <p id="position"></p>
+    <div class="buttons">
+        <button id="skip" class="light">Skip Item</button>
+        <button id="add">Add Item</button>
+    </div>
+    <div class="checkout">
+        <p id="hint">Add to Cart keeps this service on screen.</p>
+        <div class="buttons">
+            <button id="addToCart" class="light">Add to Cart</button>
+            <button id="book">Book Now</button>
+            <p id="warning"></p>
+            
+        </div>
+    </div>
+</section>
     </main>
+
+    <footer>
+        <div id="about">
+            <h3>About Us</h3>
+            <p>BroWash offers everyday laundry, ironing and shoe care.</p>
+        </div>
+        <div id="contact">
+            <h3>Contact Us</h3>
+            <p>BroWashlaundrye@gmail.com</p>
+        </div>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>
