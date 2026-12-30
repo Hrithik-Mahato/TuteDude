@@ -1,0 +1,409 @@
+/* Local font. Font load na ho to browser Arial use karega. */
+@font-face {
+    font-family: "DM Sans";
+    src: url("assets/DMSans_400Regular.ttf");
+}
+
+@font-face {
+    font-family: "DM Sans";
+    src: url("assets/DMSans_700Bold.ttf");
+    font-weight: bold;
+}
+
+/* Common styles */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f6f9f7;
+    color: #12342a;
+    font-family: "DM Sans", Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.container {
+    width: 86%;
+    max-width: 1160px;
+    margin: auto;
+}
+
+a {
+    color: #075b42;
+    text-decoration: none;
+}
+
+a:hover, summary:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3, p {
+    margin: 0 0 12px;
+}
+
+h2 {
+    font-size: 29px;
+    letter-spacing: -1px;
+}
+
+p, small, #cart {
+    color: #50655d;
+}
+
+button, .button {
+    display: inline-block;
+    background: #087653;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover, .button:hover {
+    background: #064838;
+    text-decoration: none;
+}
+
+button:disabled {
+    opacity: 0.6;
+}
+
+/* 1. Ek hi row mein elements rakhne ke liye Flexbox */
+header, nav, .hero-content, .stats .container, .row, .qualities, footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header {
+    padding: 18px 0;
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: #e9a414;
+    font-size: 25px;
+    vertical-align: top;
+}
+
+nav {
+    gap: 35px;
+}
+
+.user {
+    padding: 10px 21px;
+    background: #dff3e8;
+    color: #076046;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* 2. Hero ke dono div ko lagbhag aadhi width milegi. */
+.hero {
+    background: #edf9ef;
+    padding: 55px 0;
+}
+
+.hero-content > div {
+    width: 48%;
+}
+
+h1 {
+    font-size: 70px;
+    line-height: 1.08;
+    letter-spacing: -4px;
+}
+
+h1 span {
+    color: #087653;
+    text-decoration: underline;
+    text-decoration-color: #ffca54;
+    text-underline-offset: 9px;
+    text-decoration-thickness: 5px;
+}
+
+.hero p {
+    max-width: 465px;
+    font-size: 19px;
+    margin: 30px 0;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+}
+
+/* 3. Achievements */
+.stats {
+    background: #084b3a;
+    padding: 28px 0;
+}
+
+.stats p {
+    width: 33%;
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+
+.stats strong {
+    display: block;
+    color: #ffd05d;
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+/* 4. Booking section */
+main.container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 55px 0;
+}
+
+main > section {
+    width: 53%;
+}
+
+main > div {
+    width: 44%;
+}
+
+.card {
+    background: white;
+    border: 1px solid #dce7df;
+    border-radius: 18px;
+    padding: 28px;
+}
+
+.row {
+    border-top: 1px solid #dce7df;
+    padding: 15px 0;
+    gap: 10px;
+}
+
+small {
+    display: block;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.row button {
+    background: #e1f6ea;
+    color: #00603d;
+    padding: 10px;
+    min-width: 116px;
+    font-size: 15px;
+}
+
+.row .remove {
+    background: #ffebeb;
+    color: #9f2323;
+}
+
+.row button:hover {
+    text-decoration: underline;
+}
+
+#showMore {
+    padding: 10px 0;
+    background: white;
+    color: #087653;
+    text-decoration: underline;
+}
+
+#cart {
+    padding: 15px 0;
+}
+
+.total {
+    font-size: 19px;
+    color: #076146;
+    padding-bottom: 0;
+}
+
+#bookingForm {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 14px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    border: 1px solid #c4d5cc;
+    padding: 12px;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 18px;
+}
+
+#bookingMode, #newsletterMode {
+    margin-top: 10px;
+}
+
+#bookingMessage, #newsletterMessage {
+    margin: 12px 0 0;
+    font-size: 15px;
+}
+
+/* 5, 6, 7. About, newsletter aur footer */
+#about, .newsletter, footer {
+    padding: 55px 0;
+}
+
+#about {
+    background: white;
+    text-align: center;
+}
+
+.qualities {
+    gap: 26px;
+    align-items: flex-start;
+    margin-top: 35px;
+}
+
+.qualities div {
+    flex: 1;
+}
+
+.newsletter {
+    background: #dff5e7;
+}
+
+#newsletterForm {
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+}
+
+#newsletterForm label {
+    flex: 1;
+}
+
+#subscribeButton {
+    width: auto;
+    padding: 13px 32px;
+}
+
+footer {
+    align-items: flex-start;
+    gap: 22px;
+}
+
+footer div {
+    max-width: 350px;
+}
+
+summary {
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.social a {
+    display: inline-block;
+    width: 36px;
+    line-height: 36px;
+    text-align: center;
+    border-radius: 50%;
+    margin: 10px 5px 0 0;
+    background: #075b42;
+    color: white;
+    font-weight: bold;
+}
+
+/* Screen chhoti ho toh rows ko columns bana do. */
+@media (max-width: 1150px) {
+    h1 {
+        font-size: 5.8vw;
+        letter-spacing: -2px;
+    }
+}
+
+@media (max-width: 800px) {
+    .container {
+        width: 92%;
+    }
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        gap: 5px;
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .hero-content, main.container, .qualities, #newsletterForm, footer {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .hero-content > div, main > section, main > div, .qualities div,
+    #newsletterForm label, #subscribeButton {
+        width: 100%;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 36px 0;
+    }
+
+    h1 {
+        font-size: 10vw;
+    }
+
+    .hero p {
+        font-size: 16px;
+        margin: 24px auto;
+    }
+
+    .hero img {
+        width: 85%;
+        max-width: 360px;
+        margin: auto;
+    }
+
+    .stats p {
+        font-size: 14px;
+        padding: 0 6px;
+    }
+
+    .stats strong {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    #newsletterForm {
+        gap: 0;
+    }
+}

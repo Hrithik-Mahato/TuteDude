@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task20:JS Mini Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header class="container">
+        <a class="logo" href="#home">Bro..<span>Wash</span></a>
+        <nav>
+            <a id="home" href="#home">Home</a>
+            <a id="service" href="#services">Services</a>
+            <a id="about" href="#about_us">About Us</a>
+            <a id="contact" href="#contact">Contact Us</a>
+        </nav>
+        <span class="user">User01</span>
+    </header>
+    <section class="hero">
+        <div class="container hero-content">
+            <div>
+                <h1>Your Clothes in Expert<br><span>Laundry Services</span></h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit non alias fuga corrupti quam, mollitia veritatis sunt vero consequatur suscipit similique vel aperiam adipisci porro dicta! Magnam maiores ipsum velit!</p>
+                <a href="#services" class="button">Book a Service Today</a>
+            </div>
+            <div>
+                <img src="laundry.webp" alt="Washing machine, laundry basket and folded towels">
+            </div>
+        </div>
+    </section>
+        <section class="stats">
+        <div class="container">
+            <h2 style="color: white;">Our Achivement</h2>
+            <p><strong>15+</strong> Laundry Services</p>
+            <p><strong>240+</strong> Happy Customers</p>
+            <p><strong>2+</strong> Years of Experience</p>
+        </div>
+    </section>
+    <main id="services" class="container">
+        <section class="card">
+            <h2>Our Services</h2>
+            <p>Choose one or more services for your pickup.</p>
+            <div id="serviceList"></div>
+            <button id="showMore">View all services</button>
+            <p>Add items to the cart to book a service.</p>
+        </section>
+
+        <div>
+            <section class="card">
+                <h2>Your Cart</h2>
+                <div id="cart"></div>
+                <div class="row total">
+                    <strong>Total Amount</strong>
+                    <strong id="total">₹0</strong>
+                </div>
+            </section>
+
+            <form id="bookingForm" class="card">
+                <h2>Book Now</h2>
+                <label for="fullName">Full Name</label>
+                <input id="fullName" type="text" placeholder="Your full name" >
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="Type your email" >
+                <label for="phone">Phone Number</label>
+                <input id="phone" type="tel" placeholder="10-digit mobile number"
+                       pattern="[0-9]{10}" title="Enter exactly 10 digits">
+                <button id="bookButton" type="submit">Book Now</button>
+                <small id="bookingMode"></small>
+                <p id="bookingMessage"></p>
+            </form>
+        </div>
+    </main>
+    <section id="about_us">
+        <div>
+            <h2>Why Bro..Wash?</h2>
+            <p>We take care of every load, from sorting at pickup to Wash to the last fold.</p>
+            <div class="qualities">
+                <div>
+                    <h3>Premium Services</h3>
+                    <p>We match the wash to each fabric and its care label.</p>
+                </div>
+                <div>
+                    <h3>Quick Support</h3>
+                    <p>Email our team for help with your order.</p>
+                </div>
+                <div>
+                    <h3>Timely Delivery</h3>
+                    <p>We agree on a delivery time when we confirm your pickup.</p>
+                </div>
+                <div>
+                    <h3>Affordable Prices</h3>
+                    <p>Check the full price before you book.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="newsletter" id="newsletter">
+        <div class="container">
+            <h2>Join our newsletter</h2>
+            <p>Get laundry tips and special offers in your inbox.</p>
+            <form id="newsletterForm">
+                <label>Full Name
+                    <input id="readerName" type="text" required>
+                </label>
+                <label>Email
+                    <input id="readerEmail" type="email" required>
+                </label>
+                <button id="subscribeButton" type="submit">Subscribe</button>
+            </form>
+            <small id="newsletterMode"></small>
+            <p id="newsletterMessage"></p>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <a href="#home" class="logo">Bro..<span>Wash</span></a>
+            <p><a href="#about_us">About Us</a></p>
+        </div>
+        <div>
+            <h3>Important Links</h3>
+            <details>
+                <summary>FAQs</summary>
+                <p>How do I change my order? Click Remove Now before booking. After booking, email us.</p>
+                <p>When is pickup? We call you to agree on a date, time and address.</p>
+            </details>
+            <details>
+                <summary>Terms of Service</summary>
+                <p>Each selection covers one listed unit. Pickup is subject to confirmation. No online payment is taken.</p>
+            </details>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <a href="#">browash@gmail.com</a>
+            <p class="social">
+                <a href="https://www.facebook.com/" title="Facebook">fb</a>
+                <a href="https://www.linkedin.com/" title="LinkedIn">in</a>
+            </p>
+        </div>
+    </footer>
+    <script async src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+    <script src="email.js"></script>
+</body>
+</html>
